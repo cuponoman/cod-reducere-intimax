@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Cuvinte cheie: [cod promotional Intimax](https://cuponoman.ro/magazin/intimax), [cod reducere Intimax](https://cuponoman.ro/magazin/intimax), [voucher Intimax](https://cuponoman.ro/magazin/intimax), [cupon Intimax](https://cuponoman.ro/magazin/intimax) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/intimax](https://cuponoman.ro/magazin/intimax)...
