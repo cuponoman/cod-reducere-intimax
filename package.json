@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-intimax",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Intimax",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "intimax",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-intimax.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/intimax"
+}
